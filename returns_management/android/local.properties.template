@@ -1,0 +1,8 @@
+# Copy this file to local.properties and fill in your values.
+# Do NOT commit local.properties to version control.
+
+sdk.dir=/path/to/Android/sdk
+flutter.sdk=/path/to/flutter
+flutter.buildMode=debug
+flutter.versionCode=1
+flutter.versionName=1.0.0
